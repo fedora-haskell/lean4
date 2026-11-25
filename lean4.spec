@@ -6,7 +6,9 @@
 %bcond tests 0
 %bcond stage2 0
 # mimalloc builds via git
-%bcond mimalloc 0
+# https://github.com/leanprover/lean4/issues/11777
+# https://github.com/leanprover/lean4/issues/15741
+%bcond mimalloc 1
 
 Name:           lean4
 Version:        4.35.0
