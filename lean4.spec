@@ -11,7 +11,7 @@
 %bcond mimalloc 1
 
 Name:           lean4
-Version:        4.35.0
+Version:        4.36.0
 Release:        1%{?rcrel:.%rcrel}%{?dist}
 Summary:        Functional programming language and theorem prover
 
@@ -125,6 +125,9 @@ ln -s ../%{_lib}/%{lean}/bin/* .
 
 
 %changelog
+* Wed Nov 25 2026 Jens Petersen <petersen@redhat.com> - 4.36.0-1
+- https://lean-lang.org/doc/reference/latest/releases/v4.36.0/
+
 * Fri Oct 16 2026 Jens-Ulrik Petersen <petersen@redhat.com> - 4.35.0-1
 - https://lean-lang.org/doc/reference/latest/releases/v4.35.0/
 
